@@ -38,7 +38,7 @@ util_logger.all.info( msg );
 # usage notes
 - the logger expects config object to be provided, and can be found inside the `test/` folder ; 
 - local / npm test via both cjs and esm have all been grouped under the `test/` folder ; 
-
+- the `config-logger.js` carries certain assumptions and requirements supposed to be met for [ all util loggers in the collection ](https://github.com/yucolab/0000-util-logger/wiki).  more info can be found in the wiki page of the repo which act as the index for all loggers.
 
 # npm page
 https://www.npmjs.com/package/0000-util-logger-js
