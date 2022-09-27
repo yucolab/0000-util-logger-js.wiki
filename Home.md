@@ -41,7 +41,7 @@ util_logger.all.info( msg );
 - the `config-logger.js` carries certain assumptions and requirements supposed to be met for [ all util loggers in the collection ](https://github.com/yucolab/0000-util-logger/wiki).  more info can be found in the wiki page of the repo which act as the index for all loggers.
 
 # npm page
-https://www.npmjs.com/package/0000-util-logger-js
+https://www.npmjs.com/package/@yucolab/0000-util-logger-js
 
 
 # the collection / related repos
